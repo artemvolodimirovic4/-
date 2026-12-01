@@ -1,0 +1,12 @@
+[package]
+name = "pc-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+teloxide = { version = "0.13", features = ["macros"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "fs"] }
+xcap = "0.0.14"
+enigo = "0.2"
+arboard = "3"
+image = "0.25"
